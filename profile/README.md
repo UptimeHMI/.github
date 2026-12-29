@@ -1,28 +1,29 @@
-# UptimeHmi
+# UptimeHMI
 
-UptimeHmi is open source. The public source is published under AGPL-3.0-or-later.
+**An HMI built to keep going when a PC stops.**
 
-It is a local-first HMI that runs in the browser. A station on the plant talks to a PLC, serves the operator panel, and keeps pages, history, alarms, and guarded writes on that machine.
+UptimeHMI is an open-source HMI that runs in the browser. One server looks after all your machines. A client PC beside a machine can run that machine's project by itself, so it carries on when the server goes off.
 
-The organization is based in the United Kingdom.
+Everything runs on your own PCs and network, without a cloud. UptimeHMI talks to PLCs over OPC UA and Modbus TCP.
 
 ## Links
 
-- Website: [https://uptimehmi.com/](https://uptimehmi.com/)
-- Public repository: [https://github.com/UptimeHmi/UptimeHmi](https://github.com/UptimeHmi/UptimeHmi)
+- Website: [uptimehmi.com](https://uptimehmi.com/)
+- Source code: [UptimeHMI/UptimeHMI](https://github.com/UptimeHMI/UptimeHMI)
+- Test PLC: [UptimeHMI/UptimeHMI-test-plc](https://github.com/UptimeHMI/UptimeHMI-test-plc)
 
-## License
+## About the project
 
-The public source tree is open source under AGPL-3.0-or-later. You may run, study, share, and modify that tree under those terms.
+UptimeHMI is an independent open-source project, not a company. It is started and maintained by Shubham Patayane.
 
-Plant project files built with UptimeHmi, including screens, mappings, and recipes, remain the author's work.
+It is free to use, for companies too, under the GNU AGPL, version 3 or later. The screens, mappings and recipes you build with it are yours.
 
-A commercial license can exist beside the public license. People who already have a copy of the public tree keep the AGPL rights that came with that copy.
+## Safety
+
+**UptimeHMI is not a safety system.** Do not use it for emergency stops or to protect people. Test every project before using it on a real machine. You run it at your own risk.
 
 ## Contributing
 
-Fork the repository, create a topic branch on the fork, and open a pull request. Opening a pull request accepts the contributor terms.
+Fork the repository, create a branch on your fork and open a pull request. By opening one you accept the contributor terms.
 
-## Support
-
-[https://uptimehmi.com/](https://uptimehmi.com/) or [support@uptimehmi.com](mailto:support@uptimehmi.com).
+Questions: [support@uptimehmi.com](mailto:support@uptimehmi.com)
